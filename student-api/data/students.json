@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1796729657152",
+    "name": "Arjun",
+    "rollNumber": "101",
+    "email": "arjun555@gmail.com",
+    "marks": [
+      {
+        "subject": "maths",
+        "score": 90
+      },
+      {
+        "subject": "science",
+        "score": 85
+      }
+    ],
+    "enrolledAt": "2026-12-08T11:34:17.152Z",
+    "isActive": true
+  },
+  {
+    "id": "1796729746485",
+    "name": "Bindhu",
+    "rollNumber": "102",
+    "email": "bindhu122@gmail.com",
+    "marks": [
+      {
+        "subject": "maths",
+        "score": 98
+      },
+      {
+        "subject": "science",
+        "score": 90
+      }
+    ],
+    "enrolledAt": "2026-12-08T11:35:46.485Z",
+    "isActive": true
+  }
+]
