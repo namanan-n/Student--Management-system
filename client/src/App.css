@@ -55,4 +55,38 @@ form button { grid-column: span 1; }
 .table-heading { align-items: stretch; flex-direction: column; }
 .search { max-width: none; }
 }
+/* Dashboard statistics visibility fix */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.stat-card {
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 12px;
+  text-align: center;
+  color: #64748b;
+}
+
+.stat-card h2 {
+  display: block !important;
+  color: #3157a5 !important;
+  font-size: 32px !important;
+  font-weight: 700 !important;
+  margin: 12px 0;
+}
+
+.stat-card p,
+.stat-card small {
+  color: #64748b !important;
+}
+
+@media (max-width: 600px) {
+  .stats {
+    grid-template-columns: 1fr;
+  }
+}
 
